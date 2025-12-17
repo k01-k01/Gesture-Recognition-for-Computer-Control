@@ -104,3 +104,7 @@ gesture/
 ### 修改后端行为
 如果需要修改后端控制行为，可以编辑 [backend/router/ws.py](backend/router/ws.py) 文件。
 
+# 效果展示
+<img width="1873" height="897" alt="image" src="https://github.com/user-attachments/assets/9b230e51-1e80-4400-a571-a3882e770f96" />
+
+
